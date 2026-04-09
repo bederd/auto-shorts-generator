@@ -1,0 +1,4 @@
+agent_name: "router"
+base_skill_id: "classifier_v1"
+description: "Assesses raw trends and categorize them"
+output_contract_name: "router_contract"

@@ -1,0 +1,45 @@
+# Caches & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+.venv/
+env/
+.env/
+
+# Environment Variables & Secrets
+.env
+.env.local
+secrets.json
+credentials.json
+
+# Logs
+*.log
+data/logs/*
+!data/logs/.gitkeep
+
+# Data & Exports
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# AI & Video Rendering Outputs
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+*.csv
+*.xlsx
+
+# Testing & IDEs
+.vscode/
+.idea/
+.coverage
+htmlcov/
+
+# System specific
+.DS_Store
+Thumbs.db

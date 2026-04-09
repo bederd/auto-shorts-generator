@@ -1,0 +1,4 @@
+agent_name: "research"
+base_skill_id: "researcher_v1"
+description: "Fact-checks and bundles evidence"
+output_contract_name: "research_contract"

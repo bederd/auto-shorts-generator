@@ -1,0 +1,4 @@
+agent_name: "structuring"
+base_skill_id: "scriptwriter_v1"
+description: "Packs verified facts into a structural ContentPacket"
+output_contract_name: "structuring_contract"

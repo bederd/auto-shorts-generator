@@ -1,0 +1,6 @@
+# Local developer override definitions
+logging:
+  level: "DEBUG"
+pipeline:
+  dry_run: true
+  enable_prompt_agents: true

@@ -1,0 +1,27 @@
+app:
+  environment: "development"
+  language: "en"
+  country: "US"
+logging:
+  level: "INFO"
+  logs_dir: "./data/logs"
+storage:
+  data_dir: "./data"
+  raw_dir: "./data/raw"
+  processed_dir: "./data/processed"
+  packets_dir: "./data/packets"
+  outputs_dir: "./data/outputs"
+selenium:
+  enabled: false
+  headless: true
+  download_dir: "./data/raw/downloads"
+  strategy: "export_csv"
+  trends_url: "https://trends.google.com/trending?geo=TR&hl=tr"
+  window_width: 1440
+  window_height: 2200
+  download_timeout_sec: 30
+pipeline:
+  trend_provider: "selenium"
+  dry_run: true
+  max_selected_trends: 10
+  enable_prompt_agents: false
